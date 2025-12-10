@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first HTML page</title>
+
+    <style>
+        /* <internal style */
+        h1{
+            padding: 20px;
+            border:2px solid yellow;
+        
+        }
+        </style>
+        <link rel="stylesheet" href="styles.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <!-- in line style -->
+        <h1 style="color: #F54927;background:#FA8072">Welcome to saintgits</h1>
+    
+    </header>
+    <!-- navigation -->
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">contact me</a></li>
+            </li>
+        </ul>
+    </nav>
+    
+    
+    <main>
+        <h2 class="sub-text" >Important html tags</h2>
+    <article>
+            <section>
+                <p id="main-para"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa quos veniam velit. Eos ex amet aliquam soluta, reiciendis ad iure consequuntur molestias earum nemo et expedita rem. Doloribus, incidunt nesciunt! </p>
+                <ul>
+
+                <li>header</li>
+                <li>footer</li>
+                <li>nav</li>
+            
+                </ul>
+                <ol> 
+                 <li>figure</li>
+                 <li>section</li>
+                 <li>main</li>
+                </ol>
+             </section>
+        <figure>
+            <img src="images/images.jpg" alt="" width="500">
+        <figcaption>a variety picture
+        </figcaption>
+        </figure>
+
+     </article>
+     <article>
+        <h3 class="sub-text">useful links</h3>
+        <section>
+            <ul>
+                <li><a href="https://www.google.com/" target="_blank">google home page</a></li>
+                <li><a href="https://www.amazon.in/" target="_blank">amazon home page</a></li>
+                <li><a href="https://www.bigfootdigital.co.uk/wp-content/uploads/2020/07/image-optimisation-scaled.jpg" target="_blank">picture link</a></li>
+                <li><a href="https://www.google.com/" target="_blank"><img src= "https://cdn2.hubspot.net/hubfs/53/image8-2.jpg" alt="" width="100"> </a></li>
+                
+            </ul>
+        </section>
+    </article>
+
+    <article>
+        <form>
+            <h4>Registration form</h4>
+            <div>
+                <label for="name"> Name</label>
+                <input type="text" id="name" required>
+            </div>
+            <br>
+            <div>
+                <label for="email"> Email</label>
+                <input type="email" id="email" required>
+                
+            </div>
+            <br>
+            <div>
+                <label for="password"> Password</label>
+                <input type="password" id="password "required>
+                
+            </div>
+            <br>
+            
+           
+            <div>
+                <label for="phone"> Phone</label>
+                <input type="number" id="phone" required>
+            </div>
+            <br>
+            
+            <div>
+            <label for="department">Choose a department:</label>
+            <select name="department" id="department">
+                <option value="computer science">Computer science</option>
+                <option value="electronics"> electronics</option>
+                <option value="mechanical"> mechanical</option>
+
+            </select>
+          
+        </div>
+        <br>
+        <fieldset>
+            <legend> Select you gender: </legend>
+            <p>
+                <input type="radio" name="gender" id="female"  value="female">
+                <label for="female">Female</label>
+            </p>
+            <p>
+                <input type="radio" name="gender" id="male"  value="male">
+                <label for="male">Male</label>
+            </p>
+
+        </fieldset>
+        <button type="submit">Submit</button>
+        </form>
+    </article>
+    </main>
+ </main>
+</body>
+</html>
